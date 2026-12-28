@@ -1,5 +1,5 @@
 const PREFIX='trident-'+new URL(self.registration.scope).pathname+'-';
-const CACHE=PREFIX+"fe025277b8fad76e";
+const CACHE=PREFIX+"2d247b3a71f75566";
 self.addEventListener('install',e=>e.waitUntil((async()=>{
 const old=await caches.keys();
 const cache=await caches.open(CACHE);await cache.addAll(['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png']);
